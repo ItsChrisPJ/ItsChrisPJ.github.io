@@ -1,7 +1,7 @@
 # Portafolio · Chris Toloza
 
 Sitio estático (HTML + CSS + JS, sin dependencias ni build) publicado con GitHub Pages en
-**https://itschrispj.github.io**. Estética: un café de noche visto desde la calle, con lluvia en el
+**https://ichris.is-a.dev**. Estética: un café de noche visto desde la calle, con lluvia en el
 vidrio, un letrero de neón y los proyectos como comandas colgadas en el riel de la cocina.
 
 ## Estructura
